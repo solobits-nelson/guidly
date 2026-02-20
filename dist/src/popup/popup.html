@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guidly</title>
+    <script type="module" crossorigin src="/assets/popup.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/popup.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Guidly</h1>
+      <div class="status">
+        <span id="recordingStatus" class="status-pill">OFF</span>
+        <span id="stepCount">0 steps</span>
+      </div>
+      <div class="actions">
+        <button id="startBtn">Start Recording</button>
+        <button id="stopBtn">Stop Recording</button>
+        <button id="exportBtn">Export</button>
+      </div>
+      <p class="hint">Screenshots are stored locally in the exported ZIP.</p>
+    </div>
+  </body>
+</html>
